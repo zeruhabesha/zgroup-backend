@@ -2,7 +2,7 @@ const { OAuth2Client } = require('google-auth-library');
 const User = require('../models/User'); // Import your User model
 
 // Ensure your Google Client ID is correctly sourced (e.g., from .env)
-const GOOGLE_CLIENT_ID = process.env.REACT_APP_GOOGLE_CLIENT_ID || '448935705060-f489jminhg9pa6da78ghkjmdvnqcm8a2.apps.googleusercontent.com';
+const GOOGLE_CLIENT_ID = process.env.REACT_APP_GOOGLE_CLIENT_ID;
 const client = new OAuth2Client(GOOGLE_CLIENT_ID);
 
 async function verifyGoogleToken(req, res, next) {
